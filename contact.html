@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shajnin Rahman Omi | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">SRO<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a class="active" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <section class="page-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>Contact <span>Me</span></h1>
+            <p>Have a question or want to share feedback? Send me a message.</p>
+        </section>
+
+        <section class="contact-layout">
+            <div class="contact-intro content-card">
+                <h2>Get in Touch</h2>
+                <p>You can contact me using the details below or send a message through
+                    the form. I would be happy to hear from you.</p>
+                <p><strong>Email</strong><br><a href="mailto:shajninomi@gmail.com">shajninomi@gmail.com</a></p>
+                <p><strong>Phone</strong><br><a href="tel:01234567890">01234567890</a></p>
+                <p><strong>Location</strong><br>Sylhet, Bangladesh</p>
+            </div>
+
+            <div class="content-card form-card">
+                <h2>Send a Message</h2>
+                <!-- This is a front-end demonstration form; it does not send data to a server. -->
+                <form action="#" method="get" onsubmit="showSubmitMessage(event)">
+                    <label for="visitor-name">Name</label>
+                    <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required>
+
+                    <label for="visitor-email">Email Address</label>
+                    <input type="email" id="visitor-email" name="email" placeholder="Enter your email" required>
+
+                    <label for="message">Message or Feedback</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+                    <fieldset>
+                        <legend>Select Your Interests</legend>
+                        <label class="choice"><input type="checkbox" name="interests" value="Web Design"> Web Design</label>
+                        <label class="choice"><input type="checkbox" name="interests" value="Programming"> Programming</label>
+                        <label class="choice"><input type="checkbox" name="interests" value="Database"> Database</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Preferred Contact Method</legend>
+                        <label class="choice"><input type="radio" name="contact-method" value="Email" required> Email</label>
+                        <label class="choice"><input type="radio" name="contact-method" value="Phone"> Phone</label>
+                    </fieldset>
+
+                    <label for="department">Department or Course</label>
+                    <select id="department" name="department" required>
+                        <option value="">-- Select an option --</option>
+                        <option value="CSE">Computer Science and Engineering (CSE)</option>
+                        <option value="EEE">Electrical and Electronic Engineering (EEE)</option>
+                        <option value="BBA">Business Administration (BBA)</option>
+                        <option value="English">English</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <div class="form-buttons">
+                        <button class="button primary-button" type="submit">Submit</button>
+                        <button class="button secondary-button" type="reset">Reset</button>
+                        <button class="button alert-button" type="button" onclick="showAlert()">Alert</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 Shajnin Rahman Omi. All rights reserved.</p>
+            <p>Personal Portfolio Website</p>
+        </div>
+    </footer>
+
+    <script>
+        function showAlert() {
+            alert("Thank you for visiting my portfolio!");
+        }
+
+        function showSubmitMessage(event) {
+            event.preventDefault();
+            alert("Thank you! Your form has been completed. This demo form does not send messages to a server.");
+        }
+    </script>
+</body>
+</html>
