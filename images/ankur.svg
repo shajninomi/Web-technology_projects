@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380">
-<rect width="700" height="380" fill="#263653"/>
-<circle cx="115" cy="70" r="95" fill="#39527d"/>
-<rect x="165" y="55" width="370" height="250" rx="18" fill="#e9efff"/>
-<text x="350" y="165" fill="#263653" font-family="Arial" font-size="70" text-anchor="middle" font-weight="bold">অ</text>
-<path d="M245 205h210M245 230h150M245 255h180" stroke="#7098f5" stroke-width="12" stroke-linecap="round"/>
-<text x="350" y="345" fill="#ffffff" font-family="Arial" font-size="27" text-anchor="middle" font-weight="bold">ANKUR COMPILER</text>
-</svg>

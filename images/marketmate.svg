@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380">
-<rect width="700" height="380" fill="#263653"/>
-<circle cx="570" cy="70" r="115" fill="#39527d"/>
-<rect x="205" y="65" width="290" height="245" rx="22" fill="#e9efff"/>
-<path d="M275 130h150l-18 145H293z" fill="#7098f5"/>
-<path d="M310 135c0-55 80-55 80 0" fill="none" stroke="#263653" stroke-width="13" stroke-linecap="round"/>
-<text x="350" y="345" fill="#ffffff" font-family="Arial" font-size="27" text-anchor="middle" font-weight="bold">MARKETMATE</text>
-</svg>
